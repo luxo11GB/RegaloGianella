@@ -1,0 +1,1055 @@
+/* =========================================
+   VARIABLES
+========================================= */
+
+:root {
+    --bg-dark: #0d0b10;
+    --bg-dark-2: #17131b;
+
+    --text-main: #fffaf5;
+    --text-soft: #cfc5cd;
+
+    --gold: #e7c98a;
+    --gold-light: #f4dfad;
+
+    --rose: #d9a7b8;
+
+    --transition: 0.8s cubic-bezier(.22, 1, .36, 1);
+}
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: var(--bg-dark);
+    color: var(--text-main);
+    overflow-x: hidden;
+}
+
+button {
+    font-family: inherit;
+}
+
+
+/* =========================================
+   PANTALLAS
+========================================= */
+
+.screen {
+    min-height: 100vh;
+    min-height: 100svh;
+
+    width: 100%;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+.section {
+    min-height: 100vh;
+    min-height: 100svh;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 80px 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* =========================================
+   INTRO
+========================================= */
+
+#intro {
+    background:
+        radial-gradient(
+            circle at 50% 45%,
+            rgba(231, 201, 138, 0.08),
+            transparent 35%
+        ),
+        linear-gradient(
+            145deg,
+            #0b090d,
+            #171219 60%,
+            #0c0a0e
+        );
+}
+
+
+/* =========================================
+   CONTENIDO INTRO
+========================================= */
+
+.intro-content {
+    width: min(90%, 700px);
+
+    text-align: center;
+
+    position: relative;
+    z-index: 5;
+
+    animation: introAppear 1.5s ease forwards;
+}
+
+.date {
+    display: block;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 0.75rem;
+
+    letter-spacing: 6px;
+
+    color: var(--gold);
+
+    margin-bottom: 30px;
+}
+
+.intro-content h1 {
+    font-size: clamp(3rem, 8vw, 6.5rem);
+
+    font-weight: 400;
+
+    line-height: 0.95;
+
+    letter-spacing: -3px;
+
+    margin-bottom: 30px;
+}
+
+.intro-content p {
+    color: var(--text-soft);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 1rem;
+
+    line-height: 1.8;
+
+    max-width: 480px;
+
+    margin: auto auto 40px;
+}
+
+
+/* =========================================
+   BOTÓN PRINCIPAL
+========================================= */
+
+.main-btn {
+    border: 1px solid rgba(231, 201, 138, 0.6);
+
+    background: rgba(231, 201, 138, 0.08);
+
+    color: var(--gold-light);
+
+    padding: 16px 32px;
+
+    border-radius: 50px;
+
+    font-size: 0.75rem;
+
+    letter-spacing: 3px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.4s ease,
+        background 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.main-btn:hover {
+    transform: translateY(-4px);
+
+    background: rgba(231, 201, 138, 0.15);
+
+    box-shadow:
+        0 10px 40px rgba(231, 201, 138, 0.1);
+}
+
+.main-btn:active {
+    transform: scale(0.96);
+}
+
+
+/* =========================================
+   BOTÓN VELAS
+========================================= */
+
+.candle-container {
+    position: absolute;
+
+    bottom: 45px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 10;
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+}
+
+.candle-btn {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    background: transparent;
+
+    border: none;
+
+    color: rgba(255,255,255,0.65);
+
+    cursor: pointer;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 0.65rem;
+
+    letter-spacing: 2px;
+
+    text-align: left;
+
+    transition: 0.4s ease;
+}
+
+.candle-btn:hover {
+    color: white;
+
+    transform: translateY(-3px);
+}
+
+.candle-icon {
+    font-size: 1.7rem;
+
+    animation: candleFloat 2s ease-in-out infinite;
+}
+
+
+/* =========================================
+   ESTRELLAS
+========================================= */
+
+.stars,
+.stars::before,
+.stars::after {
+    position: absolute;
+
+    inset: 0;
+
+    pointer-events: none;
+}
+
+.stars::before {
+    content: "";
+
+    background-image:
+        radial-gradient(
+            1px 1px at 10% 20%,
+            rgba(255,255,255,.7),
+            transparent
+        ),
+        radial-gradient(
+            1px 1px at 30% 80%,
+            rgba(255,255,255,.5),
+            transparent
+        ),
+        radial-gradient(
+            1px 1px at 70% 30%,
+            rgba(255,255,255,.8),
+            transparent
+        ),
+        radial-gradient(
+            1px 1px at 90% 70%,
+            rgba(255,255,255,.5),
+            transparent
+        ),
+        radial-gradient(
+            1px 1px at 55% 60%,
+            rgba(255,255,255,.7),
+            transparent
+        );
+
+    background-size: 250px 250px;
+
+    animation: starsMove 30s linear infinite;
+}
+
+.stars::after {
+    content: "";
+
+    background:
+        radial-gradient(
+            circle at 50% 40%,
+            rgba(231, 201, 138, 0.05),
+            transparent 30%
+        );
+}
+
+
+/* =========================================
+   SECCIÓN VELAS
+========================================= */
+
+#candles {
+    background:
+        radial-gradient(
+            circle,
+            rgba(231, 201, 138, 0.09),
+            transparent 40%
+        ),
+        #0d0b10;
+}
+
+.candle-content {
+    text-align: center;
+
+    position: relative;
+
+    z-index: 5;
+}
+
+.small-title,
+.eyebrow {
+    font-family: Arial, sans-serif;
+
+    font-size: 0.65rem;
+
+    letter-spacing: 4px;
+
+    color: var(--gold);
+
+    display: block;
+
+    margin-bottom: 25px;
+}
+
+.candle-content h2 {
+    font-size: clamp(2.5rem, 7vw, 5rem);
+
+    font-weight: 400;
+
+    margin-bottom: 50px;
+}
+
+
+/* =========================================
+   PASTEL
+========================================= */
+
+.birthday-cake {
+    position: relative;
+
+    width: 180px;
+
+    margin: 0 auto 45px;
+}
+
+.cake {
+    font-size: 7rem;
+
+    filter:
+        drop-shadow(
+            0 15px 30px rgba(0,0,0,.4)
+        );
+}
+
+.candle {
+    position: absolute;
+
+    width: 12px;
+    height: 55px;
+
+    background:
+        repeating-linear-gradient(
+            45deg,
+            #e7c98a 0 5px,
+            #f6e6bd 5px 10px
+        );
+
+    left: 50%;
+
+    top: 2px;
+
+    transform: translateX(-50%);
+
+    border-radius: 4px;
+}
+
+.flame {
+    position: absolute;
+
+    width: 15px;
+    height: 24px;
+
+    background: #ffd978;
+
+    border-radius:
+        50% 50% 50% 50% /
+        65% 65% 35% 35%;
+
+    left: 50%;
+
+    top: -25px;
+
+    transform: translateX(-50%);
+
+    box-shadow:
+        0 0 15px #ffd978,
+        0 0 35px rgba(255, 217, 120, .5);
+
+    animation: flame 0.8s ease-in-out infinite alternate;
+}
+
+
+/* =========================================
+   MENSAJE DEL DESEO
+========================================= */
+
+.wish-message {
+    margin-top: 30px;
+
+    color: var(--gold-light);
+
+    font-size: 1.1rem;
+
+    line-height: 1.8;
+
+    animation: fadeUp 1s ease forwards;
+}
+
+
+/* =========================================
+   SECCIONES GENERALES
+========================================= */
+
+.section-content {
+    width: min(1100px, 92%);
+
+    text-align: center;
+}
+
+.section-content h2 {
+    font-size: clamp(2.4rem, 6vw, 5rem);
+
+    font-weight: 400;
+
+    margin-bottom: 25px;
+}
+
+.section-content > p {
+    max-width: 600px;
+
+    margin: auto;
+
+    color: var(--text-soft);
+
+    font-family: Arial, sans-serif;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   REGALO
+========================================= */
+
+#gift {
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(217,167,184,.08),
+            transparent 40%
+        ),
+        var(--bg-dark-2);
+}
+
+
+/* =========================================
+   DESEOS
+========================================= */
+
+#wishes {
+    background: #f7f1eb;
+
+    color: #241f22;
+}
+
+#wishes .eyebrow {
+    color: #8e6b48;
+}
+
+#wishes h2 {
+    color: #241f22;
+}
+
+.wish-grid {
+    margin-top: 60px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+.wish-card {
+    padding: 40px 25px;
+
+    border: 1px solid rgba(50,40,40,.1);
+
+    background: rgba(255,255,255,.5);
+
+    transition: .5s ease;
+}
+
+.wish-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,.08);
+}
+
+.wish-card span {
+    display: block;
+
+    font-size: 2rem;
+
+    margin-bottom: 20px;
+}
+
+.wish-card h3 {
+    font-size: 1.3rem;
+
+    margin-bottom: 15px;
+
+    font-weight: 400;
+}
+
+.wish-card p {
+    font-family: Arial, sans-serif;
+
+    font-size: .85rem;
+
+    line-height: 1.7;
+
+    color: #6e666a;
+}
+
+
+/* =========================================
+   RECUERDOS
+========================================= */
+
+#memories {
+    background:
+        linear-gradient(
+            180deg,
+            #171219,
+            #0d0b10
+        );
+}
+
+.memory {
+    max-width: 650px;
+
+    margin: 60px auto;
+
+    opacity: .95;
+}
+
+.memory img {
+    width: 100%;
+
+    display: block;
+
+    border-radius: 2px;
+
+    box-shadow:
+        0 30px 70px rgba(0,0,0,.4);
+}
+
+.memory p {
+    margin-top: 20px;
+
+    font-family: Arial, sans-serif;
+
+    color: var(--text-soft);
+
+    font-size: .9rem;
+}
+
+
+/* =========================================
+   CARTA
+========================================= */
+
+.letter-section {
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(231,201,138,.08),
+            transparent 45%
+        ),
+        #111015;
+}
+
+.letter {
+    width: min(750px, 92%);
+
+    padding: clamp(35px, 7vw, 80px);
+
+    background:
+        linear-gradient(
+            145deg,
+            #f9f3e9,
+            #efe4d5
+        );
+
+    color: #302a2c;
+
+    box-shadow:
+        0 40px 100px rgba(0,0,0,.45);
+
+    position: relative;
+}
+
+.letter::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 12px;
+
+    border: 1px solid rgba(80,60,40,.12);
+
+    pointer-events: none;
+}
+
+.letter .eyebrow {
+    color: #8e6b48;
+}
+
+.letter h2 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+
+    font-weight: 400;
+
+    margin-bottom: 40px;
+}
+
+.letter-text {
+    font-size: 1.05rem;
+
+    line-height: 2;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+.letter-text p {
+    margin-bottom: 25px;
+}
+
+.signature {
+    margin-top: 50px;
+
+    text-align: right;
+
+    font-size: 1.3rem;
+
+    font-style: italic;
+}
+
+
+/* =========================================
+   FINAL
+========================================= */
+
+.final-section {
+    background:
+        radial-gradient(
+            circle at 50% 45%,
+            rgba(231,201,138,.08),
+            transparent 35%
+        ),
+        #09080b;
+}
+
+.final-content {
+    width: min(700px, 90%);
+
+    text-align: center;
+
+    position: relative;
+
+    z-index: 5;
+}
+
+.final-content > span {
+    font-family: Arial, sans-serif;
+
+    font-size: .7rem;
+
+    letter-spacing: 5px;
+
+    color: var(--gold);
+}
+
+.final-content h2 {
+    font-size: clamp(3rem, 9vw, 7rem);
+
+    font-weight: 400;
+
+    margin: 30px 0;
+}
+
+.final-content p {
+    color: var(--text-soft);
+
+    font-family: Arial, sans-serif;
+
+    line-height: 1.8;
+
+    margin-bottom: 15px;
+}
+
+.final-signature {
+    margin-top: 50px;
+
+    color: var(--gold-light);
+
+    font-size: 1.4rem;
+
+    font-style: italic;
+}
+
+
+/* =========================================
+   ANIMACIONES
+========================================= */
+
+@keyframes introAppear {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+
+}
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+
+}
+
+@keyframes candleFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
+
+}
+
+@keyframes flame {
+
+    from {
+        transform:
+            translateX(-50%)
+            scale(.9)
+            rotate(-3deg);
+    }
+
+    to {
+        transform:
+            translateX(-50%)
+            scale(1.1)
+            rotate(3deg);
+    }
+
+}
+
+@keyframes starsMove {
+
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-250px);
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 800px) {
+
+    .wish-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .intro-content h1 {
+        letter-spacing: -2px;
+    }
+
+    .intro-content p {
+        font-size: .9rem;
+    }
+
+    .candle-container {
+        bottom: 30px;
+    }
+
+    .wish-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wish-card {
+        padding: 30px 20px;
+    }
+
+    .letter {
+        padding: 40px 25px;
+    }
+
+    .letter::before {
+        inset: 8px;
+    }
+
+    /* =========================================
+   LLAMA APAGADA
+========================================= */
+
+.flame-off {
+    opacity: 0 !important;
+
+    transform:
+        translateX(-50%)
+        translateY(15px)
+        scale(0) !important;
+
+    transition:
+        opacity .6s ease,
+        transform .6s ease;
+}
+
+
+/* =========================================
+   CONFETI
+========================================= */
+
+.confetti {
+    position: fixed;
+
+    top: -20px;
+
+    width: 7px;
+    height: 12px;
+
+    z-index: 9999;
+
+    pointer-events: none;
+
+    background: var(--gold);
+
+    animation:
+        confettiFall
+        4s
+        cubic-bezier(.2,.7,.3,1)
+        forwards;
+}
+
+.confetti:nth-child(3n) {
+    background: var(--rose);
+}
+
+.confetti:nth-child(4n) {
+    width: 5px;
+    height: 8px;
+}
+
+@keyframes confettiFall {
+
+    0% {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+    }
+
+}
+
+
+/* =========================================
+   BOTONES DE SECCIÓN
+========================================= */
+
+.section-btn {
+    margin-top: 50px;
+}
+
+
+/* =========================================
+   MEJORAS PARA CELULAR
+========================================= */
+
+@media (max-width: 550px) {
+
+    .screen,
+    .section {
+        min-height: 100svh;
+    }
+
+    .intro-content {
+        padding:
+            0 10px
+            80px;
+    }
+
+    .intro-content h1 {
+        font-size: clamp(
+            3rem,
+            14vw,
+            4.5rem
+        );
+    }
+
+    .main-btn {
+        min-height: 52px;
+
+        padding:
+            15px 25px;
+    }
+
+    .candle-btn {
+        padding: 12px;
+
+        font-size: .58rem;
+
+        line-height: 1.6;
+    }
+
+    .candle-icon {
+        font-size: 1.5rem;
+    }
+
+    .candle-content {
+        padding: 20px;
+    }
+
+    .candle-content h2 {
+        font-size: 3rem;
+    }
+
+    .cake {
+        font-size: 6rem;
+    }
+
+    .wish-card {
+        min-height: 190px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        justify-content: center;
+    }
+
+    .memory {
+        margin:
+            45px auto;
+    }
+
+    .memory img {
+        border-radius: 4px;
+    }
+
+    .letter-text {
+        font-size: .98rem;
+
+        line-height: 1.9;
+    }
+
+}
+
+}

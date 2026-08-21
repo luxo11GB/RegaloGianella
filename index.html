@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#0d0b10"
+    >
+
+    <title>Para ti ✨</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         1. PORTADA
+    ====================================== -->
+
+    <section id="intro" class="screen">
+
+        <div class="stars"></div>
+
+        <div class="intro-content">
+
+            <span class="date">
+                21 · 08 · 2026
+            </span>
+
+            <h1>
+                Hoy es un día especial
+            </h1>
+
+            <p>
+            Espero te guste esta carta de cumpleaños.
+            </p>
+
+            <button
+                id="startBtn"
+                class="main-btn"
+            >
+                Comenzar
+            </button>
+
+        </div>
+
+
+        <!-- BOTÓN ESPECIAL DE LAS VELAS -->
+
+        <div class="candle-container">
+
+            <button
+                id="candleBtn"
+                class="candle-btn"
+            >
+
+                <span class="candle-icon">
+                    🕯️
+                </span>
+
+                <span>
+                    PRESIONA SOLO CUANDO<br>
+                    HAYAS SOPLADO LAS VELAS
+                </span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         2. VELAS
+    ====================================== -->
+
+    <section
+        id="candles"
+        class="screen hidden"
+    >
+
+        <div class="candle-content">
+
+            <p class="small-title">
+                TU MOMENTO
+            </p>
+
+            <h2>
+                Pide un deseo...
+            </h2>
+
+
+            <div class="birthday-cake">
+
+                <div class="flame"></div>
+
+                <div class="candle">
+                    <span></span>
+                </div>
+
+                <div class="cake">
+                    🎂
+                </div>
+
+            </div>
+
+
+            <button
+                id="blowBtn"
+                class="main-btn"
+            >
+                Apagar las velas 🕯️
+            </button>
+
+
+            <div
+                id="wishMessage"
+                class="wish-message hidden"
+            >
+
+                <p>
+                    ✨ Deseo pedido.
+                </p>
+
+                <p>
+                    Ahora sí... continúa.
+                </p>
+                <button
+                    id="afterWishBtn"
+                    class="main-btn"
+                >
+                    Continuar →
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         3. REGALO
+    ====================================== -->
+
+    <section
+        id="gift"
+        class="section hidden"
+    >
+
+        <div class="section-content">
+
+            <span class="eyebrow">
+                UN PEQUEÑO REGALO
+            </span>
+
+            <h2>
+                Preparé algo para ti
+            </h2>
+
+            <p>
+                No sabía exactamente qué puede acompañar regalo,
+                decidi programarlo.
+            </p>
+            <br><br>
+            <button
+                id="giftBtn"
+                class="main-btn"
+            >
+            Continuar
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         4. DESEOS
+    ====================================== -->
+
+    <!-- =====================================
+     4. DESEOS
+====================================== -->
+
+<section
+    id="wishes"
+    class="section hidden"
+>
+
+    <div class="section-content">
+
+        <span class="eyebrow">
+            PARA ESTE NUEVO AÑO
+        </span>
+
+        <h2>
+            Algunas cosas que deseo para ti
+        </h2>
+
+
+        <div class="wish-grid">
+
+            <article class="wish-card">
+
+                <span>🏆</span>
+
+                <h3>
+                    La profesora más linda
+                </h3>
+
+                <p>
+                    Que algún día te den un premio por ser
+                    la profesora más linda, porque para mí
+                    ya lo tienes más que merecido.
+                </p>
+
+            </article>
+
+
+            <article class="wish-card">
+
+                <span>🌷</span>
+
+                <h3>
+                    Un pequeño pedido
+                </h3>
+
+                <p>
+                    Que sigas siendo así de dulce y alegre,
+                    pero también que algún día dejes de
+                    mirarme feo y seas un poquito menos
+                    odiosa.
+                </p>
+
+            </article>
+
+
+            <article class="wish-card">
+
+                <span>✨</span>
+
+                <h3>
+                    Todos tus sueños
+                </h3>
+
+                <p>
+                    Y, sobre todo, que se cumplan todas esas
+                    metas que me contaste y que puedas
+                    lograr cada una de ellas.
+                </p>
+
+            </article>
+
+        </div>
+        <br><br>
+
+
+        <button
+            id="wishesBtn"
+            class="main-btn section-btn"
+            style="background: #241f22; color: #ffffff; border-color: #241f22;"
+        >
+            Continuar
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     5. RECUERDOS
+====================================== -->
+
+<section
+    id="memories"
+    class="section hidden"
+>
+
+    <div class="section-content">
+
+
+        <h2>
+            Te doy una Gianella pequeña de la suerte
+        </h2>
+
+
+        <div
+            style="
+                display: flex;
+                justify-content: center;
+                gap: 25px;
+                width: 100%;
+                max-width: 850px;
+                margin: 50px auto 0;
+            "
+        >
+
+            <!-- TARJETA 1 -->
+
+            <div
+                style="
+                    background: #f9f3e9;
+                    padding: 12px;
+                    width: 45%;
+                    box-shadow: 0 20px 50px rgba(0,0,0,.35);
+                "
+            >
+
+                <img
+                    src="img/gianella2.jpeg"
+                    alt="Gianella de pequeña"
+                    style="
+                        width: 100%;
+                        height: 300px;
+                        object-fit: cover;
+                        display: block;
+                    "
+                >
+
+                <p
+                    style="
+                        color: #302a2c;
+                        font-family: Arial, sans-serif;
+                        font-size: .9rem;
+                        padding: 15px 5px 5px;
+                    "
+                >
+                    Estás linda de pequeña.
+                </p>
+
+            </div>
+
+
+            <!-- TARJETA 2 -->
+
+            <div
+                style="
+                    background: #f9f3e9;
+                    padding: 12px;
+                    width: 45%;
+                    box-shadow: 0 20px 50px rgba(0,0,0,.35);
+                "
+            >
+
+                <img
+                    src="img/gianella1.jpeg"
+                    alt="Gianella de grande"
+                    style="
+                        width: 100%;
+                        height: 300px;
+                        object-fit: cover;
+                        display: block;
+                    "
+                >
+
+                <p
+                    style="
+                        color: #302a2c;
+                        font-family: Arial, sans-serif;
+                        font-size: .9rem;
+                        padding: 15px 5px 5px;
+                    "
+                >
+                    Y sigues estando linda de grande. ❤️
+                </p>
+
+            </div>
+
+        </div>
+        <br><br>
+
+        <button
+            id="memoriesBtn"
+            class="main-btn section-btn"
+        >
+           Continuar
+        </button>
+
+    </div>
+
+</section>
+
+
+
+    <!-- =====================================
+         6. CARTA
+    ====================================== -->
+
+    <section
+        id="letter"
+        class="section letter-section hidden"
+    >
+
+        <div class="letter">
+
+            <span class="eyebrow">
+                UNA CARTA PARA TI
+            </span>
+
+            <h2>
+                Para ti...
+            </h2>
+
+
+            <div class="letter-text">
+
+                <p>
+                    Aquí comenzará tu carta.
+                </p>
+
+                <p>
+                    Este texto lo vamos a escribir
+                    juntos para que realmente tenga
+                    tu personalidad.
+                </p>
+
+            </div>
+
+
+            <div class="signature">
+                — Tu nombre
+            </div>
+
+
+            <button
+                id="letterBtn"
+                class="main-btn section-btn"
+            >
+                Terminar ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         7. FINAL
+    ====================================== -->
+
+    <section
+        id="final"
+        class="screen final-section hidden"
+    >
+
+        <div class="stars"></div>
+
+
+        <div class="final-content">
+
+            <span>
+                21 · 08 · 2026
+            </span>
+
+            <h2>
+                Feliz cumpleaños
+            </h2>
+
+            <p>
+                Espero que este nuevo año de tu vida
+                esté lleno de cosas bonitas.
+            </p>
+
+            <p>
+                Disfruta muchísimo tu día. ✨
+            </p>
+
+
+            <div class="final-signature">
+                — Luis
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
